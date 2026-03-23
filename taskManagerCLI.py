@@ -72,7 +72,6 @@ def chooseInput(escolha):
                 print("Tarefa não encontrada.")
 
         
-
     def remover():
 
         print("Qual Tarefa você deseja remover?")
@@ -97,7 +96,6 @@ def chooseInput(escolha):
         else:
             print("Erro: Você precisa escolher um número que esteja dentro dos números exibidos na tela.")
             
-
 
     def sair():
         print("Saindo do programa...")
